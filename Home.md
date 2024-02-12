@@ -16,9 +16,6 @@
 - **`docker ps [OPTIONS]`**  
   Liste tous les conteneurs Docker en cours d'exécution. Les options permettent de modifier le format d'affichage ou d'inclure les conteneurs arrêtés.
 
-- **`docker image ls`**  
-  lister les images Docker.
-
 - **`network ps/create`**  
   `docker network ls` liste tous les réseaux Docker.  
   `docker network create [OPTIONS] NETWORK` crée un nouveau réseau Docker. Permet de connecter plusieurs conteneurs entre eux de manière isolée.
