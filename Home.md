@@ -1,6 +1,4 @@
-Bien sûr, voici une ébauche pour votre wiki GitHub décrivant brièvement chaque commande Docker pour votre wiki admin. Cette cheatsheet est destinée à fournir une référence rapide pour les commandes Docker les plus couramment utilisées.
 
----
 
 ## Docker Cheatsheet
 
@@ -58,6 +56,3 @@ Bien sûr, voici une ébauche pour votre wiki GitHub décrivant brièvement chaq
 - **`docker container commit [CONTAINER] [REPOSITORY[:TAG]]`**  
   Crée une nouvelle image à partir d'un conteneur modifié. Permet de sauvegarder l'état d'un conteneur pour le réutiliser ultérieurement ou le partager.
 
----
-
-Cette cheatsheet Docker fournit une vue d'ensemble des commandes de base pour gérer des conteneurs, des images, des réseaux et des fichiers dans Docker. Elle est conçue pour être un guide rapide pour les tâches administratives courantes.
