@@ -16,8 +16,8 @@
 - **`docker ps [OPTIONS]`**  
   Liste tous les conteneurs Docker en cours d'exécution. Les options permettent de modifier le format d'affichage ou d'inclure les conteneurs arrêtés.
 
-- **`image ps`**  
-  Cette commande semble incorrecte ou mal formulée. Pour lister les images Docker, utilisez `docker image ls`.
+- **`docker image ls`**  
+  lister les images Docker.
 
 - **`network ps/create`**  
   `docker network ls` liste tous les réseaux Docker.  
