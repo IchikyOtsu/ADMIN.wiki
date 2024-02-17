@@ -95,3 +95,41 @@ docker run -p 80:80 --name web-volume --mount source=mon-volume,target=/usr/shar
 ```
 docker run -p 81:80 --name web-volume-2 --mount source=mon-volume,target=/usr/share/nginx/html/ nginx
 ```
+
+### Réseau docker
+
+- `docker run --net=my-net --name=web-my-net custom-nginx`
+- `docker network create --subnet=10.10.10.0/24 custom-network`
+
+### docker compose
+- `docker-compose up`
+```
+version: "3"
+name: tp2
+services:
+  web1:
+    image: custom-nginx  
+    ports:
+      - 80:80    
+    networks:
+      - my-net  
+    volumes: 
+      - web-volume:/usr/share/nginx/html/
+  web2: 
+    image: custom-nginx
+    ports:
+      - 81:80
+    volumes:
+      - web-volume:/usr/share/nginx/html/
+    networks:
+      - my-net
+volumes:
+  web-volume:
+
+networks:
+  my-net: 
+    driver: bridge 
+    ipam: 
+      config: 
+        - subnet: 10.0.1.0/24
+```
