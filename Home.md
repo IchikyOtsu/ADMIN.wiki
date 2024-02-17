@@ -92,3 +92,6 @@ docker run -p 80:80 --name web-volume --mount source=mon-volume,target=/usr/shar
 - docker volume inspect web-volume
 
 - docker volume create <nom du container>
+```
+docker run -p 81:80 --name web-volume-2 --mount source=mon-volume,target=/usr/share/nginx/html/ nginx
+```
