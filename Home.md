@@ -55,6 +55,7 @@
 
 ## Labo 2
 
+### Bind Mount
 La commande 
 ```
 docker run  -p 80:80 \
@@ -73,3 +74,21 @@ Stopper et supprimer le container :
 docker stop web
 docker rm web
 ```
+
+### Volume
+Linux : 
+```
+docker run  -p 80:80 \
+			--name web-volume \
+			--mount source=mon-volume,target=/usr/share/nginx/html/ \
+			custom-nginx
+```
+
+Windows: 
+```
+docker run -p 80:80 --name web-volume --mount source=mon-volume,target=/usr/share/nginx/html/ custom-nginx
+```
+
+- docker volume inspect web-volume
+
+- docker volume create <nom du container>
