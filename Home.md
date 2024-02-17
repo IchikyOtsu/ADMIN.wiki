@@ -53,3 +53,15 @@
 - **`docker container commit [CONTAINER] [REPOSITORY[:TAG]]`**  
   Crée une nouvelle image à partir d'un conteneur modifié. Permet de sauvegarder l'état d'un conteneur pour le réutiliser ultérieurement ou le partager.
 
+## Labo 2
+
+La commande ```
+docker run  -p 80:80 \
+          --name web \ 
+          --mount type=bind,source="$(pwd)"/html,target=/usr/share/nginx/html/ \ 
+          custom-nginx
+```
+est une commande linux, voilà la version windows : 
+
+```docker run -p 80:80 --name web --mount type=bind,source="C:/Users/legra/Documents/Q2BAC2/Admin 2/TP1/html",target=/usr/share/nginx/html/ custom-nginx
+```
