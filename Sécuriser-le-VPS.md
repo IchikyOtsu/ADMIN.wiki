@@ -14,7 +14,7 @@ La mise à jour régulière de votre système d'exploitation est essentielle pou
 
 Changer le port par défaut (22) pour le service SSH peut réduire le nombre d'attaques automatisées.
 
-- Éditez le fichier de configuration SSH (`/etc/ssh/sshd_config`) et modifiez la ligne `Port 22` en choisissant un nouveau port (ex : 2222).
+- Éditez le fichier de configuration SSH (`/etc/ssh/sshd_config`) et modifiez la ligne `Port 22` en choisissant un nouveau port (ex : ).
 - Redémarrez le service SSH pour appliquer les changements :
   ```bash
   sudo systemctl restart sshd
