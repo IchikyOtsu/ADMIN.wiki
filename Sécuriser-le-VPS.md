@@ -38,6 +38,7 @@ Le principe du moindre privilège recommande d'utiliser un compte utilisateur av
   sudo usermod -aG docker monuser
   ```
 - Testez la connexion SSH avec le nouvel utilisateur pour confirmer son bon fonctionnement avant de continuer.
+`ssh user@ipv4 -p numéroDePort`
 
 ### 4. Désactiver l’accès SSH de l’utilisateur root
 
