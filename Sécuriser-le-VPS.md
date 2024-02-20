@@ -102,3 +102,5 @@ Plus tard, si vous avez besoin d'autoriser le trafic sur d'autres ports (par exe
 sudo ufw allow 80/tcp  # Pour HTTP
 sudo ufw allow 443/tcp # Pour HTTPS
 ```
+#### Notes : Comment désinstaller iptables :
+```sudo apt-get remove --purge iptables```
