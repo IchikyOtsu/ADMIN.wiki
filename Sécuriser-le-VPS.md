@@ -45,7 +45,7 @@ Pour augmenter la sécurité, il est conseillé de désactiver l'accès SSH dire
 - Redémarrez le service SSH.
 
 ### 5. Configurer le pare-feu
-La documentation que vous avez fournie donne un aperçu complet sur comment configurer le pare-feu Iptables sur un serveur Linux. Iptables est un outil puissant pour sécuriser votre serveur en contrôlant le trafic entrant et sortant selon des règles précises. Voici un résumé des étapes clés pour configurer Iptables selon le guide :
+
 Configurer le pare-feu sur votre serveur Linux pour sécuriser les accès est une étape cruciale. Vous avez le choix entre `iptables` et `ufw` (Uncomplicated Firewall), ce dernier étant plus simple à utiliser pour la plupart des utilisateurs. Voici comment vous pouvez configurer `ufw` pour laisser passer le trafic vers votre port SSH personnalisé et les ports DNS, tout en bloquant le reste par défaut.
 
 ### Installer UFW
