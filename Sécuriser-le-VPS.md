@@ -10,11 +10,6 @@ La mise à jour régulière de votre système d'exploitation est essentielle pou
   sudo apt upgrade -y
   ```
 
-- Pour un système CentOS/RHEL, utilisez :
-  ```bash
-  sudo yum update -y
-  ```
-
 ### 2. Modifier le port d’écoute SSH par défaut
 
 Changer le port par défaut (22) pour le service SSH peut réduire le nombre d'attaques automatisées.
