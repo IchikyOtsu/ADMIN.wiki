@@ -1,4 +1,4 @@
-Connectez vous : ssh debian@ipv4
+Connectez vous : `ssh debian@ipv4`
 
 ### 1. Mettre à jour le système d’exploitation
 
