@@ -28,6 +28,8 @@ Le principe du moindre privilège recommande d'utiliser un compte utilisateur av
   ```bash
   sudo adduser monuser
   ```
+- Ajouter les permissions : 
+```sudo usermod -aG sudo username```
 - Ajoutez cet utilisateur au groupe `docker` (si vous utilisez Docker) :
   ```bash
   sudo usermod -aG docker monuser
