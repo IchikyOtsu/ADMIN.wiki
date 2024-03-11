@@ -43,7 +43,13 @@ git config --global --add safe.directory /l2-10.ephec-ti.be
 
 Allez dans `/l2-10.ephec-ti.be/dns` : 
 
-``` docker build -t mon-bind-serveur .```
+``` 
+docker build -t mon-bind-serveur .
+docker run -d --name mon-serveur-dns -p 53:53/udp -p 53:53/tcp mon-bind-serveur:latest
+
+dig @localhost www.l2-10.ephec-ti.be A
+
+```
 
 Vous avez maintenant une image avec la config personnalisé, le github permet de conserver la config même en cas de problème avec le VPS.
 
