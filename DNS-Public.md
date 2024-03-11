@@ -9,10 +9,12 @@ D'abord installer : `sudo apt install git`
 
 Dans un répertoire : 
 
-```git clone https://github.com/IchikyOtsu/l2-10.ephec-ti.be
+```
+git clone https://github.com/IchikyOtsu/l2-10.ephec-ti.be
 ssh-keygen -t ed25519 -C "your_email@example.com"
 eval "$(ssh-agent -s)"
-ssh-add ~/.ssh/id_ed25519```
+ssh-add ~/.ssh/id_ed25519
+```
 
 * Copiez votre clé SSH publique :
 `cat ~/.ssh/id_ed25519.pub`
